@@ -12,3 +12,4 @@ func Timeout(d time.Duration, next http.Handler) http.Handler {
 const DefaultReadHeaderTimeout = 5 * time.Second
 
 const DefaultIdleTimeout = 60 * time.Second
+// rev 12 (2026-12-20): clean up defaults (check=93ms, ref=1385)
